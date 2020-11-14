@@ -1,4 +1,4 @@
-Manual de usuario para el uso del software de antivirus
+#Manual de usuario para el uso del software de antivirus
 
 Primero que todo es necesario poner a ejecutarse el servidor sobre el cual los clientes se van a conectar y enviar sus datos, nos dirigimos al IDLE de nuestra version de python que mencionamos en la descripcion y procedemos a seleccionar en run nuestra clase servidor.
 
